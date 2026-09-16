@@ -1,0 +1,94 @@
+/* ==UserStyle==
+@name           FQM Kutt Dark Mode
+@description    Quick and dirty Dark Mode for Kutt
+@namespace      github.com/unseen-ninja/userstyles
+@version        2026.09.16.1
+@author         unseen;ninja
+@preprocessor   uso
+@updateURL      https://github.com/unseen-ninja/userstyles/raw/main/kutt/kutt.user.css
+
+@advanced color primaryColour "Primary Colour" "hsl(207, 90%, 64%)"
+==/UserStyle== */
+
+@-moz-document domain("l.fqm.lol") {
+
+    :root {
+        --bg-color: hsl(206, 12%, 15%);
+        --bg-color-dark: hsl(206, 12%, 12%);
+        --text-color: hsl(200, 35%, 75%);
+        --color-primary: /*[[primaryColour]]*/;
+        --outline-color: hsl(188, 100%, 34%);
+        --button-bg: linear-gradient(to right, #e0e0e0, #bdbdbd);
+        --button-bg-box-shadow-color: rgba(10, 10, 10, 0.5);
+        --button-bg-primary: linear-gradient(to right, hsl(207, 90%, 61%), hsl(218, 100%, 58%));
+        --button-bg-primary-box-shadow-color: hsla(207, 90%, 21%, 0.5);
+        --button-bg-secondary: linear-gradient(to right, hsl(262, 47%, 55%), hsl(265, 100%, 46%));
+        --button-bg-secondary-box-shadow-color: hsla(258, 58%, 32%, 0.5);
+        --button-bg-danger: linear-gradient(to right, hsl(0, 84%, 58%), hsl(0, 78%, 50%));
+        --button-bg-danger-box-shadow-color: hsla(0, 58%, 22%, 0.5);
+        --button-bg-success: linear-gradient(to right, hsl(130, 58%, 45%), hsl(130, 67%, 45%));
+        --button-bg-success-box-shadow-color: hsla(128, 80%, 28%, 0.5);
+        --button-action-shadow-color: hsla(200, 15%, 60%, 0.12);
+        --underline-color: hsl(200, 35%, 65%);
+        --secondary-text-color: hsl(200, 14%, 60%);
+        --send-icon-hover-color: hsl(262, 52%, 47%);
+        --send-spinner-icon-color: hsl(200, 15%, 70%);
+        --success-icon-color: hsl(144, 40%, 57%);
+        --error-icon-color: hsl(0, 86%, 63%);
+        --copy-icon-color: hsl(144, 40%, 57%);
+        --copy-icon-bg-color: hsl(144, 100%, 96%);
+        --copy-icon-shadow-color: hsla(200, 15%, 60%, 0.12);
+        --focus-outline-color: hsla(207, 90%, 61%, 0.5);
+        --checkbox-bg-color: /*[[primaryColour]]*/;
+        --input-shadow-color: hsla(200, 15%, 70%, 0.2);
+        --input-hover-shadow-color: hsla(200, 15%, 70%, 0.4);
+        --input-label-color: hsl(200, 35%, 25%);
+        --table-bg-color: hsl(200, 12%, 12%);
+        --table-shadow-color: hsla(200, 20%, 5%, 0.3);
+        --table-tr-border-color: hsl(200, 14%, 14%);
+        --table-tr-hover-bg-color: hsl(200, 14%, 18%);
+        --table-head-tr-border-color: hsl(200, 14%, 10%);
+        --table-status-gray-bg-color: hsl(200, 12%, 15%);
+        --keyframe-slidey-offset: 0;
+    }
+
+    .logo.nav img {
+        display: none;
+    }
+
+    table {
+        background-color: var(--table-bg-color);
+    }
+
+    #main-table-wrapper table tbody td.right-fade::after {
+        display: none;
+    }
+
+    input[type="text"],
+    input[type="password"],
+    select {
+        border: none;
+        box-shadow: none;
+        background-color: var(--bg-color-dark);
+
+        &:focus {
+            box-shadow: none;
+        }
+    }
+
+    button.nav {
+        background-color: var(--bg-color);
+        color: var(--text-color);
+    }
+
+    button.nav:disabled {
+        background-color: var(--bg-color);
+        color: var(--text-color);
+        opacity: .5;
+    }
+
+    main form button.submit svg.send {
+        fill: var(--text-color);
+    }
+
+}
