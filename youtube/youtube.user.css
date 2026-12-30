@@ -2,7 +2,7 @@
 @name           Lemon's YouTube Fixes
 @description    Opinionated YouTube Fixes
 @namespace      github.com/unseen-ninja/userstyles
-@version        2026.13.02.1
+@version        2026.30.12.1
 @author         unseen;ninja
 @preprocessor   uso
 @updateURL      https://github.com/unseen-ninja/userstyles/raw/main/youtube/youtube.user.css
@@ -34,32 +34,17 @@
   /*  Sidebar
    *  =======
    */
-    
+
+    /* You > Playlists */
+    ytd-guide-renderer .ytd-guide-section-renderer:nth-child(3) #section-items ytd-guide-entry-renderer:nth-child(2),
     /* Subscriptions */
-    #guide-renderer ytd-guide-section-renderer:nth-child(2),
-    /* You */
-    #guide-renderer ytd-guide-section-renderer:nth-child(3) #header,
-    /* Your Channel */
-    #guide-renderer ytd-guide-section-renderer:nth-child(3) #section-items ytd-guide-entry-renderer:nth-child(1),
-    /* Playlists */
-    #guide-renderer ytd-guide-section-renderer:nth-child(3) #section-items ytd-guide-entry-renderer:nth-child(3),
-    /* Liked Videos */
-    #guide-renderer ytd-guide-section-renderer:nth-child(3) #section-items ytd-guide-entry-renderer:nth-child(5),
-    /* Your Videos */
-    #guide-renderer ytd-guide-section-renderer:nth-child(3) #section-items ytd-guide-entry-renderer:nth-child(6),
-    /* Show More */
-    #guide-renderer ytd-guide-section-renderer:nth-child(3) #section-items ytd-guide-collapsible-entry-renderer,
-    
-    /* Explore */
-    #guide-renderer ytd-guide-section-renderer:nth-child(4),
-    /* More fom Youtube */
-    #guide-renderer ytd-guide-section-renderer:nth-child(5),
+    ytd-guide-renderer #items .ytd-guide-section-renderer:nth-child(4),
+    ytd-mini-guide-renderer #items ytd-mini-guide-entry-renderer:nth-child(4),
+    /* More */
+    ytd-guide-renderer #items .ytd-guide-section-renderer:nth-child(5),
+    ytd-mini-guide-renderer #items ytd-mini-guide-entry-renderer:nth-child(5),
     /* Footer */
-    #guide-renderer ytd-guide-section-renderer:nth-child(6),
-    #guide-renderer #footer,
-    /* Downloads */
-    ytd-guide-downloads-entry-renderer,
-    ytd-mini-guide-entry-renderer[aria-label="Downloads"]
+    ytd-guide-renderer #footer
     {
         display: none;
     }
@@ -76,7 +61,7 @@
     ytd-rich-grid-renderer #header,
     ytd-rich-grid-renderer #big-yoodle,
     ytd-feed-filter-chip-bar-renderer { display: none; }
-    
+
     /* Frosted Glass Overlay Fix */
     #frosted-glass.with-chipbar.ytd-app { height: 64px; }
 
